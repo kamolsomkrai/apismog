@@ -1,0 +1,676 @@
+- generic [ref=e3]:
+  - link "Skip to operations" [ref=e4] [cursor=pointer]:
+    - /url: /api-docs/#operations
+  - banner [ref=e5]:
+    - button "Switch to dark mode" [ref=e45] [cursor=pointer]
+  - generic [ref=e49]:
+    - generic [ref=e53]:
+      - heading "API ระบบเฝ้าระวังหมอกควันและสุขภาพ เขตสุขภาพที่ 1 2.0.0 OAS 3.0" [level=1] [ref=e55]:
+        - text: API ระบบเฝ้าระวังหมอกควันและสุขภาพ เขตสุขภาพที่ 1
+        - generic [ref=e56]:
+          - generic [ref=e57]: 2.0.0
+          - generic [ref=e59]: OAS 3.0
+      - generic [ref=e62]:
+        - paragraph [ref=e63]:
+          - link "คู่มือผู้ใช้งาน API พร้อมตัวอย่างคำขอและคำตอบ" [ref=e64] [cursor=pointer]:
+            - /url: "/api-manual/"
+        - paragraph [ref=e65]: เอกสารการใช้งาน API ภาษาไทย ครอบคลุมมาตรการ 1–4 รูปภาพและ PDF ข้อมูล PM2.5 จุดความร้อน สถิติสุขภาพ เวชภัณฑ์ และการเฝ้าระวังเชิงรุก
+        - paragraph [ref=e66]: API /api/public/v2 รองรับทั้ง 8 จังหวัดเขตสุขภาพที่ 1 ข้อมูลแบบรายการมี pagination สำหรับวนเรียกให้ครบทุกหน้า
+        - paragraph [ref=e67]: start_date และ end_date ใช้วันที่ ค.ศ. รูปแบบ YYYY-MM-DD ส่วน year ใช้ปีของข้อมูลที่ต้องการ
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - text: Servers
+        - combobox [ref=e74]:
+          - option "/ - เซิร์ฟเวอร์เดียวกับหน้าเอกสารนี้ (แนะนำ)" [selected]
+          - option "http://localhost:3000 - เซิร์ฟเวอร์พัฒนาในเครื่อง (npm start หรือ npm run dev)"
+          - option "http://localhost:3006 - เซิร์ฟเวอร์ Docker ในเครื่อง"
+      - button "Authorize" [ref=e76] [cursor=pointer]
+    - main [ref=e80]:
+      - generic [ref=e83]:
+        - generic [ref=e85]:
+          - heading [level=3] [ref=e86] [cursor=pointer]:
+            - link "ส่งออกข้อมูลเขตสุขภาพที่ 1" [ref=e87]:
+              - /url: /api-docs/#/%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%201
+            - paragraph [ref=e90]: ส่งออกข้อมูลสรุปรายวันระดับจังหวัดในเขตสุขภาพที่ 1 ไม่ต้องยืนยันตัวตน
+            - button "Collapse operation" [expanded] [ref=e91]
+          - generic [ref=e95]:
+            - generic [ref=e98] [cursor=pointer]:
+              - button "POST /api/region1_export/pm25 ค่าเฉลี่ย PM2.5 รายวันระดับจังหวัด" [ref=e99]:
+                - generic [ref=e100]: POST
+                - generic [ref=e101]:
+                  - link "/api/region1_export/pm25" [ref=e103]:
+                    - /url: /api-docs/#/%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%201/post_api_region1_export_pm25
+                  - generic [ref=e105]: ค่าเฉลี่ย PM2.5 รายวันระดับจังหวัด
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/region1_export/pm25" [ref=e106]
+            - generic [ref=e111] [cursor=pointer]:
+              - button "POST /api/region1_export/preparation รายงานการเตรียมความพร้อม มาตรการที่ 1 แยกจังหวัดและวันกิจกรรม" [ref=e112]:
+                - generic [ref=e113]: POST
+                - generic [ref=e114]:
+                  - link "/api/region1_export/preparation" [ref=e116]:
+                    - /url: /api-docs/#/%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%201/post_api_region1_export_preparation
+                  - generic [ref=e118]: รายงานการเตรียมความพร้อม มาตรการที่ 1 แยกจังหวัดและวันกิจกรรม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/region1_export/preparation" [ref=e119]
+            - generic [ref=e124] [cursor=pointer]:
+              - button "POST /api/region1_export/emergency รายงานสถานการณ์ฉุกเฉิน ศูนย์ PHEOC กลุ่มเสี่ยง และห้องปลอดฝุ่น" [ref=e125]:
+                - generic [ref=e126]: POST
+                - generic [ref=e127]:
+                  - link "/api/region1_export/emergency" [ref=e129]:
+                    - /url: /api-docs/#/%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%201/post_api_region1_export_emergency
+                  - generic [ref=e131]: รายงานสถานการณ์ฉุกเฉิน ศูนย์ PHEOC กลุ่มเสี่ยง และห้องปลอดฝุ่น
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/region1_export/emergency" [ref=e132]
+            - generic [ref=e137] [cursor=pointer]:
+              - button "POST /api/region1_export/health รายงานการดูแลเด็กเล็ก หญิงตั้งครรภ์ ผู้สูงอายุ และผู้ใช้ห้องปลอดฝุ่น" [ref=e138]:
+                - generic [ref=e139]: POST
+                - generic [ref=e140]:
+                  - link "/api/region1_export/health" [ref=e142]:
+                    - /url: /api-docs/#/%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%82%E0%B8%95%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%97%E0%B8%B5%E0%B9%88%201/post_api_region1_export_health
+                  - generic [ref=e144]: รายงานการดูแลเด็กเล็ก หญิงตั้งครรภ์ ผู้สูงอายุ และผู้ใช้ห้องปลอดฝุ่น
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/region1_export/health" [ref=e145]
+        - generic [ref=e149]:
+          - heading [level=3] [ref=e150] [cursor=pointer]:
+            - link "ข้อมูลแดชบอร์ดเดิม" [ref=e151]:
+              - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%8A%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1
+            - paragraph [ref=e154]: ข้อมูลแดชบอร์ดสาธารณะ ไม่ต้องยืนยันตัวตน
+            - button "Collapse operation" [expanded] [ref=e155]
+          - generic [ref=e159]:
+            - generic [ref=e162] [cursor=pointer]:
+              - button "POST /api/public/diseasebyhospital จำนวนผู้ป่วยแยกตามกลุ่มโรคและโรงพยาบาล" [ref=e163]:
+                - generic [ref=e164]: POST
+                - generic [ref=e165]:
+                  - link "/api/public/diseasebyhospital" [ref=e167]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%8A%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1/post_api_public_diseasebyhospital
+                  - generic [ref=e169]: จำนวนผู้ป่วยแยกตามกลุ่มโรคและโรงพยาบาล
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/public/diseasebyhospital" [ref=e170]
+            - generic [ref=e175] [cursor=pointer]:
+              - button "POST /api/public/pm25 ข้อมูล PM2.5 รายอำเภอ" [ref=e176]:
+                - generic [ref=e177]: POST
+                - generic [ref=e178]:
+                  - link "/api/public/pm25" [ref=e180]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%8A%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1/post_api_public_pm25
+                  - generic [ref=e182]: ข้อมูล PM2.5 รายอำเภอ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "post /api/public/pm25" [ref=e183]
+            - generic [ref=e188] [cursor=pointer]:
+              - button "GET /api/public/activitylist รายการกิจกรรมมาตรการที่ 1 พร้อมข้อมูลไฟล์แนบแบบเดิม" [ref=e189]:
+                - generic [ref=e190]: GET
+                - generic [ref=e191]:
+                  - link "/api/public/activitylist" [ref=e193]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%8A%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1/get_api_public_activitylist
+                  - generic [ref=e195]: รายการกิจกรรมมาตรการที่ 1 พร้อมข้อมูลไฟล์แนบแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/activitylist" [ref=e196]
+            - generic [ref=e201] [cursor=pointer]:
+              - button "GET /api/public/cluster สรุปกลุ่มก้อนผู้ป่วย" [ref=e202]:
+                - generic [ref=e203]: GET
+                - generic [ref=e204]:
+                  - link "/api/public/cluster" [ref=e206]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%94%E0%B8%8A%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1/get_api_public_cluster
+                  - generic [ref=e208]: สรุปกลุ่มก้อนผู้ป่วย
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/cluster" [ref=e209]
+        - generic [ref=e213]:
+          - heading [level=3] [ref=e214] [cursor=pointer]:
+            - link "ข้อมูลสาธารณะ เวอร์ชั่น 2" [ref=e215]:
+              - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202
+            - button "Collapse operation" [expanded] [ref=e216]
+          - generic [ref=e220]:
+            - generic [ref=e223] [cursor=pointer]:
+              - button "GET /api/public/v2/catalog รายการ API สาธารณะและพารามิเตอร์ที่รองรับ" [ref=e224]:
+                - generic [ref=e225]: GET
+                - generic [ref=e226]:
+                  - link "/api/public/v2/catalog" [ref=e228]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_catalog
+                  - generic [ref=e230]: รายการ API สาธารณะและพารามิเตอร์ที่รองรับ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/catalog" [ref=e231]
+            - generic [ref=e236] [cursor=pointer]:
+              - button "GET /api/public/v2/provinces รายชื่อจังหวัดเขตสุขภาพที่ 1" [ref=e237]:
+                - generic [ref=e238]: GET
+                - generic [ref=e239]:
+                  - link "/api/public/v2/provinces" [ref=e241]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_provinces
+                  - generic [ref=e243]: รายชื่อจังหวัดเขตสุขภาพที่ 1
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/provinces" [ref=e244]
+            - generic [ref=e249] [cursor=pointer]:
+              - button "GET /api/public/v2/districts รายชื่ออำเภอ" [ref=e250]:
+                - generic [ref=e251]: GET
+                - generic [ref=e252]:
+                  - link "/api/public/v2/districts" [ref=e254]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_districts
+                  - generic [ref=e256]: รายชื่ออำเภอ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/districts" [ref=e257]
+            - generic [ref=e262] [cursor=pointer]:
+              - button "GET /api/public/v2/hospitals รายชื่อหน่วยบริการ" [ref=e263]:
+                - generic [ref=e264]: GET
+                - generic [ref=e265]:
+                  - link "/api/public/v2/hospitals" [ref=e267]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_hospitals
+                  - generic [ref=e269]: รายชื่อหน่วยบริการ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/hospitals" [ref=e270]
+            - generic [ref=e275] [cursor=pointer]:
+              - button "GET /api/public/v2/activity-categories ประเภทกิจกรรมมาตรการที่ 1" [ref=e276]:
+                - generic [ref=e277]: GET
+                - generic [ref=e278]:
+                  - link "/api/public/v2/activity-categories" [ref=e280]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_activity_categories
+                  - generic [ref=e282]: ประเภทกิจกรรมมาตรการที่ 1
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/activity-categories" [ref=e283]
+            - generic [ref=e288] [cursor=pointer]:
+              - button "GET /api/public/v2/activities รายการกิจกรรมมาตรการทั้ง 4" [ref=e289]:
+                - generic [ref=e290]: GET
+                - generic [ref=e291]:
+                  - link "/api/public/v2/activities" [ref=e293]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_activities
+                  - generic [ref=e295]: รายการกิจกรรมมาตรการทั้ง 4
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/activities" [ref=e296]
+            - generic [ref=e301] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/4/periods ช่วงเวลาเปิดศูนย์ PHEOC และประกาศห้ามเผา" [ref=e302]:
+                - generic [ref=e303]: GET
+                - generic [ref=e304]:
+                  - link "/api/public/v2/measures/4/periods" [ref=e306]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_4_periods
+                  - generic [ref=e308]: ช่วงเวลาเปิดศูนย์ PHEOC และประกาศห้ามเผา
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/4/periods" [ref=e309]
+            - generic [ref=e314] [cursor=pointer]:
+              - button "GET /api/public/v2/hotspots ข้อมูลจุดความร้อน" [ref=e315]:
+                - generic [ref=e316]: GET
+                - generic [ref=e317]:
+                  - link "/api/public/v2/hotspots" [ref=e319]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_hotspots
+                  - generic [ref=e321]: ข้อมูลจุดความร้อน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/hotspots" [ref=e322]
+            - generic [ref=e327] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/hospitals จำนวนผู้ป่วยแยกตามโรคและโรงพยาบาล" [ref=e328]:
+                - generic [ref=e329]: GET
+                - generic [ref=e330]:
+                  - link "/api/public/v2/diseases/hospitals" [ref=e332]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_hospitals
+                  - generic [ref=e334]: จำนวนผู้ป่วยแยกตามโรคและโรงพยาบาล
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/hospitals" [ref=e335]
+            - generic [ref=e340] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/districts จำนวนผู้ป่วยแยกตามโรคและอำเภอ" [ref=e341]:
+                - generic [ref=e342]: GET
+                - generic [ref=e343]:
+                  - link "/api/public/v2/diseases/districts" [ref=e345]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_districts
+                  - generic [ref=e347]: จำนวนผู้ป่วยแยกตามโรคและอำเภอ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/districts" [ref=e348]
+            - generic [ref=e353] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/daily สถิติการรับบริการรายวันตามรหัสโรคและกลุ่มอายุ" [ref=e354]:
+                - generic [ref=e355]: GET
+                - generic [ref=e356]:
+                  - link "/api/public/v2/diseases/daily" [ref=e358]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_daily
+                  - generic [ref=e360]: สถิติการรับบริการรายวันตามรหัสโรคและกลุ่มอายุ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/daily" [ref=e361]
+            - generic [ref=e366] [cursor=pointer]:
+              - button "GET /api/public/v2/clusters สรุปกลุ่มก้อนผู้ป่วยระดับหน่วยบริการ" [ref=e367]:
+                - generic [ref=e368]: GET
+                - generic [ref=e369]:
+                  - link "/api/public/v2/clusters" [ref=e371]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_clusters
+                  - generic [ref=e373]: สรุปกลุ่มก้อนผู้ป่วยระดับหน่วยบริการ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/clusters" [ref=e374]
+            - generic [ref=e379] [cursor=pointer]:
+              - button "GET /api/public/v2/supplies/catalog บัญชีรายการเวชภัณฑ์" [ref=e380]:
+                - generic [ref=e381]: GET
+                - generic [ref=e382]:
+                  - link "/api/public/v2/supplies/catalog" [ref=e384]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_supplies_catalog
+                  - generic [ref=e386]: บัญชีรายการเวชภัณฑ์
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/supplies/catalog" [ref=e387]
+            - generic [ref=e392] [cursor=pointer]:
+              - button "GET /api/public/v2/supplies/stock คงคลังเวชภัณฑ์ปัจจุบันรายหน่วยบริการ" [ref=e393]:
+                - generic [ref=e394]: GET
+                - generic [ref=e395]:
+                  - link "/api/public/v2/supplies/stock" [ref=e397]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_supplies_stock
+                  - generic [ref=e399]: คงคลังเวชภัณฑ์ปัจจุบันรายหน่วยบริการ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/supplies/stock" [ref=e400]
+            - generic [ref=e405] [cursor=pointer]:
+              - button "GET /api/public/v2/proactive/campaigns รอบกิจกรรมเฝ้าระวังเชิงรุก" [ref=e406]:
+                - generic [ref=e407]: GET
+                - generic [ref=e408]:
+                  - link "/api/public/v2/proactive/campaigns" [ref=e410]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_campaigns
+                  - generic [ref=e412]: รอบกิจกรรมเฝ้าระวังเชิงรุก
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/campaigns" [ref=e413]
+            - generic [ref=e418] [cursor=pointer]:
+              - button "GET /api/public/v2/facilities ข้อมูลที่ตั้งและประเภทสถานพยาบาล" [ref=e419]:
+                - generic [ref=e420]: GET
+                - generic [ref=e421]:
+                  - link "/api/public/v2/facilities" [ref=e423]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_facilities
+                  - generic [ref=e425]: ข้อมูลที่ตั้งและประเภทสถานพยาบาล
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/facilities" [ref=e426]
+            - generic [ref=e431] [cursor=pointer]:
+              - button "GET /api/public/v2/disease-groups กลุ่มโรคที่ใช้กรองรายงานสุขภาพ" [ref=e432]:
+                - generic [ref=e433]: GET
+                - generic [ref=e434]:
+                  - link "/api/public/v2/disease-groups" [ref=e436]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_disease_groups
+                  - generic [ref=e438]: กลุ่มโรคที่ใช้กรองรายงานสุขภาพ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/disease-groups" [ref=e439]
+            - generic [ref=e444] [cursor=pointer]:
+              - button "GET /api/public/v2/population ประชากรอ้างอิงรายจังหวัดและปี" [ref=e445]:
+                - generic [ref=e446]: GET
+                - generic [ref=e447]:
+                  - link "/api/public/v2/population" [ref=e449]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_population
+                  - generic [ref=e451]: ประชากรอ้างอิงรายจังหวัดและปี
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/population" [ref=e452]
+            - generic [ref=e457] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/kpi ตัวชี้วัด จำนวนผู้ป่วย และอัตราป่วยต่อแสนประชากร" [ref=e458]:
+                - generic [ref=e459]: GET
+                - generic [ref=e460]:
+                  - link "/api/public/v2/diseases/kpi" [ref=e462]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_kpi
+                  - generic [ref=e464]: ตัวชี้วัด จำนวนผู้ป่วย และอัตราป่วยต่อแสนประชากร
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/kpi" [ref=e465]
+            - generic [ref=e470] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/monthly สรุปจำนวนผู้ป่วยรายเดือนตามชุดข้อมูลรายงาน" [ref=e471]:
+                - generic [ref=e472]: GET
+                - generic [ref=e473]:
+                  - link "/api/public/v2/diseases/monthly" [ref=e475]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_monthly
+                  - generic [ref=e477]: สรุปจำนวนผู้ป่วยรายเดือนตามชุดข้อมูลรายงาน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/monthly" [ref=e478]
+            - generic [ref=e483] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/weekly สถิติผู้ป่วยรายโรงพยาบาลสำหรับรายงานสัปดาห์" [ref=e484]:
+                - generic [ref=e485]: GET
+                - generic [ref=e486]:
+                  - link "/api/public/v2/diseases/weekly" [ref=e488]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_weekly
+                  - generic [ref=e490]: สถิติผู้ป่วยรายโรงพยาบาลสำหรับรายงานสัปดาห์
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/weekly" [ref=e491]
+            - generic [ref=e496] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/sex-age จำนวนผู้ป่วยแยกตามเพศและกลุ่มอายุ" [ref=e497]:
+                - generic [ref=e498]: GET
+                - generic [ref=e499]:
+                  - link "/api/public/v2/diseases/sex-age" [ref=e501]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_sex_age
+                  - generic [ref=e503]: จำนวนผู้ป่วยแยกตามเพศและกลุ่มอายุ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/sex-age" [ref=e504]
+            - generic [ref=e509] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/chronic จำนวนผู้ป่วยโรคเรื้อรังแยกตามเพศ" [ref=e510]:
+                - generic [ref=e511]: GET
+                - generic [ref=e512]:
+                  - link "/api/public/v2/diseases/chronic" [ref=e514]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_chronic
+                  - generic [ref=e516]: จำนวนผู้ป่วยโรคเรื้อรังแยกตามเพศ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/chronic" [ref=e517]
+            - generic [ref=e522] [cursor=pointer]:
+              - button "GET /api/public/v2/situation สถานการณ์ฝุ่นและผู้ป่วย 4 กลุ่มโรครายวัน" [ref=e523]:
+                - generic [ref=e524]: GET
+                - generic [ref=e525]:
+                  - link "/api/public/v2/situation" [ref=e527]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_situation
+                  - generic [ref=e529]: สถานการณ์ฝุ่นและผู้ป่วย 4 กลุ่มโรครายวัน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/situation" [ref=e530]
+            - generic [ref=e535] [cursor=pointer]:
+              - button "GET /api/public/v2/reporting/receipts ประวัติรับรายงานระดับหน่วยบริการ" [ref=e536]:
+                - generic [ref=e537]: GET
+                - generic [ref=e538]:
+                  - link "/api/public/v2/reporting/receipts" [ref=e540]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_reporting_receipts
+                  - generic [ref=e542]: ประวัติรับรายงานระดับหน่วยบริการ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/reporting/receipts" [ref=e543]
+            - generic [ref=e548] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/1 การเตรียมความพร้อม" [ref=e549]:
+                - generic [ref=e550]: GET
+                - generic [ref=e551]:
+                  - link "/api/public/v2/measures/1" [ref=e553]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_1
+                  - generic [ref=e555]: การเตรียมความพร้อม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/1" [ref=e556]
+            - generic [ref=e561] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/2 การดูแลกลุ่มเสี่ยง" [ref=e562]:
+                - generic [ref=e563]: GET
+                - generic [ref=e564]:
+                  - link "/api/public/v2/measures/2" [ref=e566]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_2
+                  - generic [ref=e568]: การดูแลกลุ่มเสี่ยง
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/2" [ref=e569]
+            - generic [ref=e574] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/3 บริการทางการแพทย์และห้องปลอดฝุ่น" [ref=e575]:
+                - generic [ref=e576]: GET
+                - generic [ref=e577]:
+                  - link "/api/public/v2/measures/3" [ref=e579]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_3
+                  - generic [ref=e581]: บริการทางการแพทย์และห้องปลอดฝุ่น
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/3" [ref=e582]
+            - generic [ref=e587] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/4 การจัดการสถานการณ์และบังคับใช้กฎหมาย" [ref=e588]:
+                - generic [ref=e589]: GET
+                - generic [ref=e590]:
+                  - link "/api/public/v2/measures/4" [ref=e592]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_4
+                  - generic [ref=e594]: การจัดการสถานการณ์และบังคับใช้กฎหมาย
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/4" [ref=e595]
+            - generic [ref=e600] [cursor=pointer]:
+              - 'button "GET /api/public/v2/measures/1/{id} รายละเอียดมาตรการที่ 1 ตามรหัสระเบียน" [ref=e601]':
+                - generic [ref=e602]: GET
+                - generic [ref=e603]:
+                  - 'link "/api/public/v2/measures/1/{id}" [ref=e605]':
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_1_id_
+                  - generic [ref=e607]: รายละเอียดมาตรการที่ 1 ตามรหัสระเบียน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/measures/1/{id}" [ref=e608]'
+            - generic [ref=e613] [cursor=pointer]:
+              - 'button "GET /api/public/v2/measures/2/{id} รายละเอียดมาตรการที่ 2 ตามรหัสระเบียน" [ref=e614]':
+                - generic [ref=e615]: GET
+                - generic [ref=e616]:
+                  - 'link "/api/public/v2/measures/2/{id}" [ref=e618]':
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_2_id_
+                  - generic [ref=e620]: รายละเอียดมาตรการที่ 2 ตามรหัสระเบียน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/measures/2/{id}" [ref=e621]'
+            - generic [ref=e626] [cursor=pointer]:
+              - 'button "GET /api/public/v2/measures/3/{id} รายละเอียดมาตรการที่ 3 ตามรหัสระเบียน" [ref=e627]':
+                - generic [ref=e628]: GET
+                - generic [ref=e629]:
+                  - 'link "/api/public/v2/measures/3/{id}" [ref=e631]':
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_3_id_
+                  - generic [ref=e633]: รายละเอียดมาตรการที่ 3 ตามรหัสระเบียน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/measures/3/{id}" [ref=e634]'
+            - generic [ref=e639] [cursor=pointer]:
+              - 'button "GET /api/public/v2/measures/4/{id} รายละเอียดมาตรการที่ 4 ตามรหัสระเบียน" [ref=e640]':
+                - generic [ref=e641]: GET
+                - generic [ref=e642]:
+                  - 'link "/api/public/v2/measures/4/{id}" [ref=e644]':
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_4_id_
+                  - generic [ref=e646]: รายละเอียดมาตรการที่ 4 ตามรหัสระเบียน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/measures/4/{id}" [ref=e647]'
+            - generic [ref=e652] [cursor=pointer]:
+              - button "GET /api/public/v2/measures/summary สรุปมาตรการทั้ง 4 แยกจังหวัดและปี" [ref=e653]:
+                - generic [ref=e654]: GET
+                - generic [ref=e655]:
+                  - link "/api/public/v2/measures/summary" [ref=e657]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_measures_summary
+                  - generic [ref=e659]: สรุปมาตรการทั้ง 4 แยกจังหวัดและปี
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/measures/summary" [ref=e660]
+            - generic [ref=e665] [cursor=pointer]:
+              - button "GET /api/public/v2/diseases/summary สรุปจำนวนผู้ป่วยแยกจังหวัด กลุ่มโรค และช่วงเวลา" [ref=e666]:
+                - generic [ref=e667]: GET
+                - generic [ref=e668]:
+                  - link "/api/public/v2/diseases/summary" [ref=e670]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_diseases_summary
+                  - generic [ref=e672]: สรุปจำนวนผู้ป่วยแยกจังหวัด กลุ่มโรค และช่วงเวลา
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/diseases/summary" [ref=e673]
+            - generic [ref=e678] [cursor=pointer]:
+              - button "GET /api/public/v2/supplies/summary สรุปยอดคงคลังเวชภัณฑ์รายจังหวัด" [ref=e679]:
+                - generic [ref=e680]: GET
+                - generic [ref=e681]:
+                  - link "/api/public/v2/supplies/summary" [ref=e683]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_supplies_summary
+                  - generic [ref=e685]: สรุปยอดคงคลังเวชภัณฑ์รายจังหวัด
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/supplies/summary" [ref=e686]
+            - generic [ref=e691] [cursor=pointer]:
+              - button "GET /api/public/v2/pm25 ข้อมูลการตรวจวัด PM2.5" [ref=e692]:
+                - generic [ref=e693]: GET
+                - generic [ref=e694]:
+                  - link "/api/public/v2/pm25" [ref=e696]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_pm25
+                  - generic [ref=e698]: ข้อมูลการตรวจวัด PM2.5
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/pm25" [ref=e699]
+            - generic [ref=e704] [cursor=pointer]:
+              - button "GET /api/public/v2/pm25/summary ค่าเฉลี่ย ต่ำสุด และสูงสุดของ PM2.5 รายอำเภอต่อวัน" [ref=e705]:
+                - generic [ref=e706]: GET
+                - generic [ref=e707]:
+                  - link "/api/public/v2/pm25/summary" [ref=e709]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_pm25_summary
+                  - generic [ref=e711]: ค่าเฉลี่ย ต่ำสุด และสูงสุดของ PM2.5 รายอำเภอต่อวัน
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/pm25/summary" [ref=e712]
+            - generic [ref=e717] [cursor=pointer]:
+              - 'button "GET /api/public/v2/proactive/summary สรุปการเฝ้าระวังเชิงรุก: จำนวนผู้ตอบและผู้มีอาการจาก PM2.5" [ref=e718]':
+                - generic [ref=e719]: GET
+                - generic [ref=e720]:
+                  - link "/api/public/v2/proactive/summary" [ref=e722]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_summary
+                  - generic [ref=e724]: "สรุปการเฝ้าระวังเชิงรุก: จำนวนผู้ตอบและผู้มีอาการจาก PM2.5"
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/summary" [ref=e725]
+            - generic [ref=e730] [cursor=pointer]:
+              - 'button "GET /api/public/v2/proactive/symptoms สรุปการเฝ้าระวังเชิงรุก: อาการผิดปกติ" [ref=e731]':
+                - generic [ref=e732]: GET
+                - generic [ref=e733]:
+                  - link "/api/public/v2/proactive/symptoms" [ref=e735]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_symptoms
+                  - generic [ref=e737]: "สรุปการเฝ้าระวังเชิงรุก: อาการผิดปกติ"
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/symptoms" [ref=e738]
+            - generic [ref=e743] [cursor=pointer]:
+              - 'button "GET /api/public/v2/proactive/chronic สรุปการเฝ้าระวังเชิงรุก: โรคประจำตัว" [ref=e744]':
+                - generic [ref=e745]: GET
+                - generic [ref=e746]:
+                  - link "/api/public/v2/proactive/chronic" [ref=e748]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_chronic
+                  - generic [ref=e750]: "สรุปการเฝ้าระวังเชิงรุก: โรคประจำตัว"
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/chronic" [ref=e751]
+            - generic [ref=e756] [cursor=pointer]:
+              - 'button "GET /api/public/v2/proactive/behaviors สรุปการเฝ้าระวังเชิงรุก: พฤติกรรมป้องกันตนเอง" [ref=e757]':
+                - generic [ref=e758]: GET
+                - generic [ref=e759]:
+                  - link "/api/public/v2/proactive/behaviors" [ref=e761]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_behaviors
+                  - generic [ref=e763]: "สรุปการเฝ้าระวังเชิงรุก: พฤติกรรมป้องกันตนเอง"
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/behaviors" [ref=e764]
+            - generic [ref=e769] [cursor=pointer]:
+              - 'button "GET /api/public/v2/proactive/services สรุปการเฝ้าระวังเชิงรุก: การใช้บริการและรับอุปกรณ์ป้องกัน" [ref=e770]':
+                - generic [ref=e771]: GET
+                - generic [ref=e772]:
+                  - link "/api/public/v2/proactive/services" [ref=e774]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%20%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%202/public_proactive_services
+                  - generic [ref=e776]: "สรุปการเฝ้าระวังเชิงรุก: การใช้บริการและรับอุปกรณ์ป้องกัน"
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/proactive/services" [ref=e777]
+        - generic [ref=e781]:
+          - heading [level=3] [ref=e782] [cursor=pointer]:
+            - link "รูปภาพและไฟล์แนบมาตรการ" [ref=e783]:
+              - /url: /api-docs/#/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3
+            - button "Collapse operation" [expanded] [ref=e784]
+          - generic [ref=e788]:
+            - generic [ref=e791] [cursor=pointer]:
+              - button "GET /api/public/v2/images รายการรูปภาพประกอบมาตรการ" [ref=e792]:
+                - generic [ref=e793]: GET
+                - generic [ref=e794]:
+                  - link "/api/public/v2/images" [ref=e796]:
+                    - /url: /api-docs/#/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3/public_images
+                  - generic [ref=e798]: รายการรูปภาพประกอบมาตรการ
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/images" [ref=e799]
+            - generic [ref=e804] [cursor=pointer]:
+              - button "GET /api/public/v2/files รายการไฟล์แนบมาตรการ ทั้งรูปภาพและ PDF" [ref=e805]:
+                - generic [ref=e806]: GET
+                - generic [ref=e807]:
+                  - link "/api/public/v2/files" [ref=e809]:
+                    - /url: /api-docs/#/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3/public_files
+                  - generic [ref=e811]: รายการไฟล์แนบมาตรการ ทั้งรูปภาพและ PDF
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/public/v2/files" [ref=e812]
+            - generic [ref=e817] [cursor=pointer]:
+              - 'button "GET /api/public/v2/images/{id} เปิดรูปภาพหรือ PDF ตามรหัสไฟล์แนบ รุ่น 2" [ref=e818]':
+                - generic [ref=e819]: GET
+                - generic [ref=e820]:
+                  - 'link "/api/public/v2/images/{id}" [ref=e822]':
+                    - /url: /api-docs/#/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3/public_images_id_
+                  - generic [ref=e824]: เปิดรูปภาพหรือ PDF ตามรหัสไฟล์แนบ รุ่น 2
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/images/{id}" [ref=e825]'
+            - generic [ref=e830] [cursor=pointer]:
+              - 'button "GET /api/public/v2/files/{id} เปิดไฟล์แนบมาตรการ รูปภาพหรือ PDF" [ref=e831]':
+                - generic [ref=e832]: GET
+                - generic [ref=e833]:
+                  - 'link "/api/public/v2/files/{id}" [ref=e835]':
+                    - /url: /api-docs/#/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B9%81%E0%B8%99%E0%B8%9A%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%81%E0%B8%B2%E0%B8%A3/public_files_id_
+                  - generic [ref=e837]: เปิดไฟล์แนบมาตรการ รูปภาพหรือ PDF
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - 'button "get /api/public/v2/files/{id}" [ref=e838]'
+        - generic [ref=e842]:
+          - heading [level=3] [ref=e843] [cursor=pointer]:
+            - link "ข้อมูลสาธารณะเดิมอื่น ๆ" [ref=e844]:
+              - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86
+            - button "Collapse operation" [expanded] [ref=e845]
+          - generic [ref=e849]:
+            - generic [ref=e852] [cursor=pointer]:
+              - button "GET /api/measure1 ข้อมูลสรุปมาตรการที่ 1 ตามรูปแบบเดิม" [ref=e853]:
+                - generic [ref=e854]: GET
+                - generic [ref=e855]:
+                  - link "/api/measure1" [ref=e857]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_measure1
+                  - generic [ref=e859]: ข้อมูลสรุปมาตรการที่ 1 ตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/measure1" [ref=e860]
+            - generic [ref=e865] [cursor=pointer]:
+              - button "GET /api/measure2 ข้อมูลสรุปมาตรการที่ 2 ตามรูปแบบเดิม" [ref=e866]:
+                - generic [ref=e867]: GET
+                - generic [ref=e868]:
+                  - link "/api/measure2" [ref=e870]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_measure2
+                  - generic [ref=e872]: ข้อมูลสรุปมาตรการที่ 2 ตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/measure2" [ref=e873]
+            - generic [ref=e878] [cursor=pointer]:
+              - button "GET /api/measure3 ข้อมูลสรุปมาตรการที่ 3 ตามรูปแบบเดิม" [ref=e879]:
+                - generic [ref=e880]: GET
+                - generic [ref=e881]:
+                  - link "/api/measure3" [ref=e883]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_measure3
+                  - generic [ref=e885]: ข้อมูลสรุปมาตรการที่ 3 ตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/measure3" [ref=e886]
+            - generic [ref=e891] [cursor=pointer]:
+              - button "GET /api/measure4 ข้อมูลสรุปมาตรการที่ 4 ตามรูปแบบเดิม" [ref=e892]:
+                - generic [ref=e893]: GET
+                - generic [ref=e894]:
+                  - link "/api/measure4" [ref=e896]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_measure4
+                  - generic [ref=e898]: ข้อมูลสรุปมาตรการที่ 4 ตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/measure4" [ref=e899]
+            - generic [ref=e904] [cursor=pointer]:
+              - button "GET /api/frontend/supplielist บัญชีเวชภัณฑ์ตามรูปแบบเดิม" [ref=e905]:
+                - generic [ref=e906]: GET
+                - generic [ref=e907]:
+                  - link "/api/frontend/supplielist" [ref=e909]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_frontend_supplielist
+                  - generic [ref=e911]: บัญชีเวชภัณฑ์ตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/frontend/supplielist" [ref=e912]
+            - generic [ref=e917] [cursor=pointer]:
+              - button "GET /api/frontend/summary ข้อมูลคงคลังจากรายการล่าสุดตามรูปแบบเดิม" [ref=e918]:
+                - generic [ref=e919]: GET
+                - generic [ref=e920]:
+                  - link "/api/frontend/summary" [ref=e922]:
+                    - /url: /api-docs/#/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B0%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%20%E0%B9%86/get_api_frontend_summary
+                  - generic [ref=e924]: ข้อมูลคงคลังจากรายการล่าสุดตามรูปแบบเดิม
+              - generic "Copy path to clipboard":
+                - button "Copy path to clipboard"
+              - button "get /api/frontend/summary" [ref=e925]
+      - generic [ref=e930]:
+        - heading [level=4] [ref=e931] [cursor=pointer]:
+          - button "Schemas" [expanded] [ref=e932]
+        - button [ref=e939] [cursor=pointer]:
+          - strong [ref=e942]: PublicPagination

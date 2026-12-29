@@ -1,0 +1,19 @@
+{
+  "activityId": 3001,
+  "riskHealthInfo": 1,
+  "riskHealthSocial": 1,
+  "riskChildTotal": 1,
+  "riskChildTakeCare": 1,
+  "riskOlderTotal": 1,
+  "riskOlderTakeCare": 1,
+  "riskPregnantTotal": 1,
+  "riskPregnantTakeCare": 1,
+  "riskBedriddenTotal": 1,
+  "riskBedriddenTakeCare": 1,
+  "riskHeartTotal": 1,
+  "riskHeartTakeCare": 1,
+  "riskCopdTotal": 1,
+  "riskCopdTakeCare": 1,
+  "healthcareOfficer": 1,
+  "year": 2569
+}

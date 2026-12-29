@@ -5,16 +5,16 @@ const region1ExportController = require("../controllers/region1ExportController"
 /**
  * @swagger
  * tags:
- *   name: Region1Export
- *   description: Endpoints for Health Region 1 Data Export
+ *   name: ส่งออกข้อมูลเขตสุขภาพที่ 1
+ *   description: ส่งออกข้อมูลสรุปรายวันระดับจังหวัดในเขตสุขภาพที่ 1 ไม่ต้องยืนยันตัวตน
  */
 
 /**
  * @swagger
  * /api/region1_export/pm25:
  *   post:
- *     summary: Get PM2.5 data for Region 1
- *     tags: [Region1Export]
+ *     summary: ค่าเฉลี่ย PM2.5 รายวันระดับจังหวัด
+ *     tags: [ส่งออกข้อมูลเขตสุขภาพที่ 1]
  *     requestBody:
  *       required: false
  *       content:
@@ -42,15 +42,15 @@ const region1ExportController = require("../controllers/region1ExportController"
  *                   - type: array
  *                     items:
  *                       type: string
- *                 description: Optional Region 1 province code(s) to filter (accepts both `provinces` and `PROVINCES`). Defaults to all 8 provinces.
+ *                 description: รหัสจังหวัดเดียวหรือหลายจังหวัด รองรับชื่อพารามิเตอร์ provinces และ PROVINCES หากไม่ส่งจะรวม 8 จังหวัดเขตสุขภาพที่ 1
  *                 example: ["54"]
  *     responses:
  *       200:
- *         description: Success
+ *         description: สำเร็จ พร้อมข้อมูลและการแบ่งหน้า
  *       400:
- *         description: Invalid province code(s)
+ *         description: รหัสจังหวัดไม่ถูกต้องหรืออยู่นอกเขตสุขภาพที่ 1
  *       500:
- *         description: Internal server error
+ *         description: เกิดข้อผิดพลาดภายในระบบ
  */
 router.post("/pm25", region1ExportController.getPm25);
 
@@ -58,8 +58,8 @@ router.post("/pm25", region1ExportController.getPm25);
  * @swagger
  * /api/region1_export/preparation:
  *   post:
- *     summary: Get preparation reports for Region 1
- *     tags: [Region1Export]
+ *     summary: รายงานการเตรียมความพร้อม มาตรการที่ 1 แยกจังหวัดและวันกิจกรรม
+ *     tags: [ส่งออกข้อมูลเขตสุขภาพที่ 1]
  *     requestBody:
  *       required: false
  *       content:
@@ -81,13 +81,13 @@ router.post("/pm25", region1ExportController.getPm25);
  *                   - type: array
  *                     items:
  *                       type: string
- *                 description: Optional Region 1 province code(s) to filter (accepts both `provinces` and `PROVINCES`). Defaults to all 8 provinces.
+ *                 description: รหัสจังหวัดเดียวหรือหลายจังหวัด รองรับ provinces และ PROVINCES หากไม่ส่งจะรวม 8 จังหวัดเขตสุขภาพที่ 1
  *                 example: ["54"]
  *     responses:
  *       200:
- *         description: Success
+ *         description: สำเร็จ พร้อมข้อมูลและการแบ่งหน้า
  *       400:
- *         description: Invalid province code(s)
+ *         description: รหัสจังหวัดไม่ถูกต้องหรืออยู่นอกเขตสุขภาพที่ 1
  */
 router.post("/preparation", region1ExportController.getPreparation);
 
@@ -95,8 +95,8 @@ router.post("/preparation", region1ExportController.getPreparation);
  * @swagger
  * /api/region1_export/emergency:
  *   post:
- *     summary: Get emergency reports for Region 1
- *     tags: [Region1Export]
+ *     summary: รายงานสถานการณ์ฉุกเฉิน ศูนย์ PHEOC กลุ่มเสี่ยง และห้องปลอดฝุ่น
+ *     tags: [ส่งออกข้อมูลเขตสุขภาพที่ 1]
  *     requestBody:
  *       required: false
  *       content:
@@ -118,13 +118,13 @@ router.post("/preparation", region1ExportController.getPreparation);
  *                   - type: array
  *                     items:
  *                       type: string
- *                 description: Optional Region 1 province code(s) to filter (accepts both `provinces` and `PROVINCES`). Defaults to all 8 provinces.
+ *                 description: รหัสจังหวัดเดียวหรือหลายจังหวัด รองรับ provinces และ PROVINCES หากไม่ส่งจะรวม 8 จังหวัดเขตสุขภาพที่ 1
  *                 example: ["54"]
  *     responses:
  *       200:
- *         description: Success
+ *         description: สำเร็จ พร้อมข้อมูลและการแบ่งหน้า
  *       400:
- *         description: Invalid province code(s)
+ *         description: รหัสจังหวัดไม่ถูกต้องหรืออยู่นอกเขตสุขภาพที่ 1
  */
 router.post("/emergency", region1ExportController.getEmergency);
 
@@ -132,8 +132,8 @@ router.post("/emergency", region1ExportController.getEmergency);
  * @swagger
  * /api/region1_export/health:
  *   post:
- *     summary: Get health reports for Region 1
- *     tags: [Region1Export]
+ *     summary: รายงานการดูแลเด็กเล็ก หญิงตั้งครรภ์ ผู้สูงอายุ และผู้ใช้ห้องปลอดฝุ่น
+ *     tags: [ส่งออกข้อมูลเขตสุขภาพที่ 1]
  *     requestBody:
  *       required: false
  *       content:
@@ -155,13 +155,13 @@ router.post("/emergency", region1ExportController.getEmergency);
  *                   - type: array
  *                     items:
  *                       type: string
- *                 description: Optional Region 1 province code(s) to filter (accepts both `provinces` and `PROVINCES`). Defaults to all 8 provinces.
+ *                 description: รหัสจังหวัดเดียวหรือหลายจังหวัด รองรับ provinces และ PROVINCES หากไม่ส่งจะรวม 8 จังหวัดเขตสุขภาพที่ 1
  *                 example: ["54"]
  *     responses:
  *       200:
- *         description: Success
+ *         description: สำเร็จ พร้อมข้อมูลและการแบ่งหน้า
  *       400:
- *         description: Invalid province code(s)
+ *         description: รหัสจังหวัดไม่ถูกต้องหรืออยู่นอกเขตสุขภาพที่ 1
  */
 router.post("/health", region1ExportController.getHealth);
 

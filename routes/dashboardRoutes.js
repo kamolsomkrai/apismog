@@ -12,16 +12,16 @@ const router = express.Router();
 /**
  * @swagger
  * tags:
- *   name: PublicDashboard
- *   description: Public endpoints for Dashboard data (no authentication required)
+ *   name: ข้อมูลแดชบอร์ดเดิม
+ *   description: ข้อมูลแดชบอร์ดสาธารณะ ไม่ต้องยืนยันตัวตน
  */
 
 /**
  * @swagger
  * /api/public/diseasebyhospital:
  *   post:
- *     summary: Get disease summary by hospital
- *     tags: [PublicDashboard]
+ *     summary: จำนวนผู้ป่วยแยกตามกลุ่มโรคและโรงพยาบาล
+ *     tags: [ข้อมูลแดชบอร์ดเดิม]
  *     requestBody:
  *       required: false
  *       content:
@@ -31,7 +31,7 @@ const router = express.Router();
  *             properties:
  *               province:
  *                 type: string
- *                 description: Province name or code matching `summary_disease_hospital.province`
+ *                 description: ชื่อจังหวัด เช่น แพร่
  *                 example: "แพร่"
  *               start_date:
  *                 type: string
@@ -43,15 +43,15 @@ const router = express.Router();
  *                 example: "2026-01-31"
  *               search:
  *                 type: string
- *                 description: Partial match against disease group name
+ *                 description: ค้นหาบางส่วนของชื่อกลุ่มโรค
  *                 example: "ทางเดินหายใจ"
  *     responses:
  *       200:
- *         description: List of disease counts by hospital
+ *         description: รายการจำนวนผู้ป่วยแยกโรงพยาบาล ส่งกลับเป็นอาร์เรย์โดยตรง
  *       400:
- *         description: Validation error
+ *         description: พารามิเตอร์ไม่ถูกต้อง
  *       500:
- *         description: Internal server error
+ *         description: เกิดข้อผิดพลาดภายในระบบ
  */
 router.post(
   "/diseasebyhospital",
@@ -68,8 +68,8 @@ router.post(
  * @swagger
  * /api/public/pm25:
  *   post:
- *     summary: Get PM2.5 data by district
- *     tags: [PublicDashboard]
+ *     summary: ข้อมูล PM2.5 รายอำเภอ
+ *     tags: [ข้อมูลแดชบอร์ดเดิม]
  *     requestBody:
  *       required: false
  *       content:
@@ -79,7 +79,7 @@ router.post(
  *             properties:
  *               province:
  *                 type: string
- *                 description: Province name or code matching `pm25_dang.province`
+ *                 description: ชื่อจังหวัด
  *                 example: "แพร่"
  *               start_date:
  *                 type: string
@@ -91,14 +91,14 @@ router.post(
  *                 example: "2026-01-07"
  *               search:
  *                 type: string
- *                 description: Filter by `event_valid`
+ *                 description: ค่ากรองสถานะการตรวจวัด
  *     responses:
  *       200:
- *         description: List of PM2.5 records with district codes
+ *         description: รายการ PM2.5 พร้อมรหัสอำเภอ ส่งกลับเป็นอาร์เรย์โดยตรง
  *       400:
- *         description: Validation error
+ *         description: พารามิเตอร์ไม่ถูกต้อง
  *       500:
- *         description: Internal server error
+ *         description: เกิดข้อผิดพลาดภายในระบบ
  */
 router.post(
   "/pm25",
@@ -111,19 +111,33 @@ router.post(
   getPm25Controller
 );
 
+/**
+ * @swagger
+ * /api/public/activitylist:
+ *   get:
+ *     summary: รายการกิจกรรมมาตรการที่ 1 พร้อมข้อมูลไฟล์แนบแบบเดิม
+ *     description: คืนอาร์เรย์โดยตรง หากต้องการแบ่งหน้าและ URL เปิดรูปให้ใช้ /api/public/v2/measures/1
+ *     tags: [ข้อมูลแดชบอร์ดเดิม]
+ *     security: []
+ *     responses:
+ *       200:
+ *         description: รายการกิจกรรมและไฟล์แนบ
+ *       500:
+ *         description: เกิดข้อผิดพลาดภายในระบบ
+ */
 router.get("/activitylist", getActivityListController);
 
 /**
  * @swagger
  * /api/public/cluster:
  *   get:
- *     summary: Get disease cluster summary
- *     tags: [PublicDashboard]
+ *     summary: สรุปกลุ่มก้อนผู้ป่วย
+ *     tags: [ข้อมูลแดชบอร์ดเดิม]
  *     responses:
  *       200:
- *         description: List of cluster summary records
+ *         description: รายการสรุปกลุ่มก้อนผู้ป่วย ส่งกลับเป็นอาร์เรย์โดยตรง
  *       500:
- *         description: Internal server error
+ *         description: เกิดข้อผิดพลาดภายในระบบ
  */
 router.get("/cluster", getClusterController);
 

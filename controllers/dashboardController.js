@@ -1,5 +1,6 @@
 // controllers/dashboardController.js
 const { validationResult } = require("express-validator");
+const { absoluteFileUrls } = require('../helpers/publicFileUrls');
 const {
   getDiseaseByHospital,
   getPm25,
@@ -64,6 +65,7 @@ const getActivityListController = async (req, res) => {
 
   try {
     const supplyList = await getActivityList();
+    absoluteFileUrls(req, supplyList);
     res.json(supplyList);
   } catch (error) {
     console.error("Error fetching activity list:", error);

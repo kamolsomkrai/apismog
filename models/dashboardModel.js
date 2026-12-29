@@ -103,7 +103,19 @@ const getActivityList = async () => {
         (
             SELECT 
                 JSON_ARRAYAGG(
-                    JSON_OBJECT('file_path', m1u.file_path)
+                    JSON_OBJECT(
+                        'upload_id', m1u.upload_id,
+                        'measure1_id', m1u.measure1_id,
+                        'file_type', m1u.file_type,
+                        'extension', m1u.extension,
+                        'file_size', m1u.file_size,
+                        'file_url', CONCAT('/api/public/v2/files/', m1u.upload_id),
+                        'image_url', CASE
+                            WHEN LOWER(TRIM(LEADING '.' FROM m1u.extension)) IN ('jpg','jpeg','jfif','png','webp','gif','avif')
+                            THEN CONCAT('/api/public/v2/images/', m1u.upload_id)
+                            ELSE NULL
+                        END
+                    )
                 )
             FROM 
                 measure1_upload m1u

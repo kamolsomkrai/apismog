@@ -1,0 +1,8 @@
+.swagger-ui,
+.swagger-ui * {
+  font-family: "Noto Sans Thai", sans-serif !important;
+}
+/* Preserve alignment of API paths and request/response examples. */
+.swagger-ui :is(code, pre, .microlight, .microlight *, .opblock-summary-path, .opblock-summary-path *, .highlight-code, .highlight-code *) {
+  font-family: Consolas, "Liberation Mono", monospace !important;
+}

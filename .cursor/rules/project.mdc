@@ -1,0 +1,8 @@
+---
+description: Shared project instructions and automatic skill selection
+alwaysApply: true
+---
+
+Read and follow the repository-root `AGENTS.md` before working on a task. It is the canonical source for shared rules, automatic skill selection, repository conventions, and verification.
+
+Select the smallest relevant set of skills using its routing table. Read `.agents/skills/<name>/SKILL.md` before applying a skill; fall back to `.agent/skills/<name>/SKILL.md` when necessary.

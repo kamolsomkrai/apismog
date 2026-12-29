@@ -1,6 +1,7 @@
 // app.js
 require("dotenv").config();
 const express = require("express");
+const path = require("node:path");
 const cors = require("cors");
 const cookieParser = require("cookie-parser");
 const morgan = require("morgan");
@@ -18,6 +19,7 @@ const authenticateApiKey = require("./middlewares/authenticateApiKey");
 const apiLogger = require("./middlewares/apiLogger");
 const swaggerUi = require("swagger-ui-express");
 const swaggerSpecs = require("./config/swagger");
+const { createManualMiddleware } = require("./helpers/apiManual");
 
 const authRoutes = require("./routes/authRoutes");
 const suppliesRoutes = require("./routes/suppliesRoutes");
@@ -32,6 +34,7 @@ const measure4Routes = require("./routes/measure4");
 const dashboardRoutes = require("./routes/dashboardRoutes");
 const pherRoutes = require("./routes/pherRoutes");
 const region1ExportRoutes = require("./routes/region1ExportRoutes");
+const { createPublicRouter } = require("./routes/publicV2Routes");
 
 const app = express();
 
@@ -51,13 +54,15 @@ app.use(cookieParser());
 app.use(morgan("combined"));
 
 // CORS Configuration
-app.use(
-  cors({
-    origin: process.env.CLIENT_URL || "http://localhost:3000",
-    methods: ["GET", "POST", "PUT", "DELETE"],
-    allowedHeaders: ["Content-Type", "Authorization", "x-api-key"], // Added x-api-key
-  })
-);
+app.use(cors((req, callback) => {
+  const isPublic = /^\/api\/(public(?:\/|$)|region1_export(?:\/|$))/.test(req.path);
+  callback(null, {
+    origin: isPublic ? '*' : process.env.CLIENT_URL || 'http://localhost:3000',
+    methods: isPublic ? ['GET', 'HEAD', 'POST', 'OPTIONS'] : ['GET', 'POST', 'PUT', 'DELETE'],
+    allowedHeaders: ['Content-Type', 'Authorization', 'x-api-key'],
+    exposedHeaders: ['RateLimit-Limit', 'RateLimit-Remaining', 'RateLimit-Reset', 'Retry-After', 'Content-Disposition', 'Content-Description'],
+  });
+}));
 
 // Rate Limiting สำหรับทุกเส้นทาง
 app.use("/api/", generalApiLimiter);
@@ -71,6 +76,7 @@ app.use("/api/measure1", measure1Routes);
 app.use("/api/measure2", measure2Routes);
 app.use("/api/measure3", measure3Routes);
 app.use("/api/measure4", measure4Routes);
+app.use("/api/public/v2", createPublicRouter());
 app.use("/api/public", dashboardRoutes);
 app.use("/api/pher", pherRoutes);
 app.use("/api/region1_export", region1ExportRoutes); // Export APIs for Health Region 1
@@ -90,7 +96,16 @@ app.use(
 );
 
 // Swagger Documentation
-app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpecs));
+app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'docs/manual/home.html')));
+app.use('/api-manual', createManualMiddleware());
+app.get('/api-docs.json', (req, res) => res.json(swaggerSpecs));
+app.use("/api-docs", helmet.contentSecurityPolicy({
+  directives: { imgSrc: ["'self'", 'data:', 'blob:'] },
+}), swaggerUi.serve, swaggerUi.setup(swaggerSpecs, {
+  customSiteTitle: 'เอกสาร API ระบบเฝ้าระวังหมอกควัน เขตสุขภาพที่ 1',
+  customCssUrl: ['/api-manual/fonts.css', '/api-manual/swagger-font.css'],
+  swaggerOptions: { validatorUrl: null, docExpansion: 'none', displayRequestDuration: true },
+}));
 
 // Health Check Endpoint
 app.get("/api/health", (req, res) => {
@@ -104,6 +119,9 @@ app.use((err, req, res, next) => {
 
 // Start the server
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Express API running on port ${PORT}`);
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Express API running on port ${PORT}`);
+  });
+}
+module.exports = app;

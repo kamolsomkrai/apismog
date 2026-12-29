@@ -16,3 +16,6 @@ node_modules/
 package-lock.json
 testde.js
 scripts/fixUnknownData.js
+API_EXPORT_MANUAL.md
+.agent
+.agents

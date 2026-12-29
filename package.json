@@ -22,7 +22,7 @@
     "joi": "^18.3.2",
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.10.0",
-    "mysql2": "^3.12.0",
+    "mysql2": "^3.27.0",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.1",
     "uuid": "^11.1.0",
@@ -33,6 +33,6 @@
   },
   "overrides": {
     "glob": "^14.0.6",
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.30"
   }
 }

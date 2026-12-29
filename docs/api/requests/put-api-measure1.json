@@ -1,0 +1,17 @@
+{
+  "activityId": 3001,
+  "activityCatalog": 1,
+  "activityDetail": "จัดกิจกรรมให้ความรู้เรื่องการป้องกันฝุ่น PM2.5",
+  "activityDate": "2026-12-01",
+  "year": 2569,
+  "files": [
+    {
+      "filePath": "uploads/activity-example.jpg",
+      "fileName": "activity-example.jpg",
+      "fileType": "image/jpeg",
+      "extension": "jpg",
+      "fileSize": 1024,
+      "year": 2569
+    }
+  ]
+}
